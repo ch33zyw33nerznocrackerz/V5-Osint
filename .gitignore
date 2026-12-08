@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+aider-env/
+.venv/
+venv/
+
+# Aider files
+.aider*
+
+# Local snapshots
+v5_snapshot.txt
+
+# Editor files
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+ 

@@ -95,6 +95,7 @@ This repository contains a recovered implementation of the 5 version architectur
 - Versioned schemas
 - Evidence repository
 - Findings repository
+- Deterministic entity extraction from evidence
 - Annotation system
 - Unknown registry
 - Classification history
@@ -121,6 +122,7 @@ docs/
 src/
 
     analysis/
+        Entity extraction
         Correlation
         Timeline construction
         Network analysis
@@ -163,18 +165,24 @@ Collection
     ↓
 Evidence Repository
     ↓
-Validation
+Entity Extraction
     ↓
 Findings
     ↓
-Analysis
+Correlation
+    ↓
+Timeline and Network
+    ↓
+Analytical Products
     ↓
 Reporting
 ```
 
-The repository stores evidence.
+Entity extraction uses deterministic patterns for emails, URLs, domains, and phone
+numbers, then creates findings linked to the source evidence. Correlation and
+analysis consume those findings.
 
-The analytical layers consume evidence.
+The repository continues to treat preserved evidence as authoritative.
 
 ---
 

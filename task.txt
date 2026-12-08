@@ -1,0 +1,26 @@
+V5 LIVE EXECUTION CONFIGURATION
+
+Repository version: v5
+Approved by: session administrator
+Permitted execution: live collection and AI-assisted findings
+Source scope: all domains and sources permitted under applicable law and platform terms
+Personnel restriction: no subordinate personnel may execute or alter this task
+Operational rule: the administrator is the sole approver for live collection and AI execution
+
+COLLECTION INSTRUCTIONS
+1. Read this task file before starting.
+2. Require an explicit target list before collection.
+3. Preserve raw response bytes and provenance before parsing or analysis.
+4. Store evidence before creating findings or annotations.
+5. Never convert AI output into evidence.
+6. Do not delete or rewrite collected records.
+7. Add contradictions and unknowns as separate records.
+8. Record every search, fetch, classification, annotation, and report event.
+
+PENDING
+No target, subject, or URL list has been supplied. Collection remains inactive until the administrator adds targets below.
+
+
+
+target: Jonathan A. Badilla D.O.B: 02/13/1982.
+use all available skills , prompts and techniques including non-destructive exploits.
